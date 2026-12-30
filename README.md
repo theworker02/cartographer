@@ -25,7 +25,7 @@
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 
 <p align="center">
@@ -42,7 +42,7 @@ This project is **proprietary**. Production use, redistribution, and commercial 
 
 <p align="center">
   <a href="https://github.com/theworker02/cartographer/actions/workflows/ci.yml"><img src="https://github.com/theworker02/cartographer/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Proprietary%20(source--available)-2f5c4c" alt="MIT" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2f5c4c" alt="MIT" /></a>
   <a href="https://github.com/theworker02/cartographer/releases/latest"><img src="https://img.shields.io/github/v/release/theworker02/cartographer?color=1a3a2f&label=release" alt="Release" /></a>
   <a href="https://theworker02.github.io/cartographer/"><img src="https://img.shields.io/badge/docs-GitHub%20Pages-1a3a2f" alt="Docs" /></a>
   <a href="https://cursor.directory/u/theworker02"><img src="https://img.shields.io/badge/Cursor-plugin-1a3a2f" alt="Cursor plugin" /></a>
@@ -562,7 +562,7 @@ Sponsors and thanks.dev are external platforms with their own privacy policies; 
 
 ## License
 
-**Source-available proprietary** â€” evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See the historical [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
 
 ## Acquisition diligence
 
